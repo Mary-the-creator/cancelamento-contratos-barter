@@ -31,4 +31,4 @@ Service Portal widgets · Scripted REST API · MID Server · Catalog Client Scri
 - `prototipo.html`: protótipo navegável no navegador (baixe e abra)
 - `vinculo-contratos.js`: trecho resumido da técnica
 
-> Projeto desenvolvido na Agro Amazônia. Telas recriadas para portfólio, com a identidade da empresa e dados fictícios; trechos de código, quando há, foram reescritos e resumidos e não são o código de produção.
+> Projeto desenvolvido na Agro Amazônia. Telas recriadas para portfólio no padrão visual do ConectAA, com dados fictícios; trechos de código, quando há, foram reescritos e resumidos e não são o código de produção.
